@@ -52,4 +52,4 @@ jobs:
       - uses: actions/download-artifact@v4
         with:
           name: virus_diag-build
-      - run: echo "Projet validé : déploiement de virus_diag.zip (simulation)"
+      - run: echo 'Projet valide - deploiement de virus_diag.zip (simulation)'
