@@ -10,7 +10,7 @@ class LogisticRegression(Model):
         self.epochs = epochs
 
     def _sigmoid(self, z):
-        return 1 / (1 + np.exp(z))
+        return 1 / (1 + np.exp(-z))
 
     def train(self, X, y):
         n, d = X.shape
